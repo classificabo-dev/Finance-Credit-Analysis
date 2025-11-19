@@ -1,0 +1,114 @@
+🛠️ Pré-requisitos
+Python 3.7 ou superior
+
+Pip (gerenciador de pacotes Python)
+
+📦 Instalação
+Clone o repositório:
+
+bash
+git clone [url-do-repositorio]
+cd credit-analysis
+Instale as dependências:
+
+bash
+pip install pandas matplotlib openpyxl
+🎯 Como Usar
+Preparar os dados:
+
+Edite o arquivo Python para incluir seus dados de pagamentos e clientes
+
+Ou modifique o código para ler de arquivos CSV/Excel
+
+Executar a análise:
+
+bash
+python credit_analysis.py
+Verificar os resultados:
+
+credit_analysis_report.xlsx - Relatório completo em Excel
+
+credit_analysis_chart.pdf - Gráficos de análise em PDF
+
+📁 Estrutura dos Arquivos
+text
+credit-analysis/
+│
+├── credit_analysis.py          # Código principal
+├── credit_analysis_report.xlsx # Relatório gerado (Excel)
+├── credit_analysis_chart.pdf   # Gráficos gerados (PDF)
+└── README.md                   # Este arquivo
+📈 Saída do Sistema
+Arquivo Excel (credit_analysis_report.xlsx)
+Planilha 1: Payment Log
+
+Histórico completo de pagamentos
+
+Data e valor das transações
+
+Planilha 2: Customer List
+
+Informações cadastrais dos clientes
+
+Limites de crédito e contatos
+
+Planilha 3: Credit Analysis
+
+Exposição financeira calculada
+
+Percentual de uso do limite
+
+Classificação de risco
+
+Arquivo PDF (credit_analysis_chart.pdf)
+Gráfico 1: Comparação Limite vs Exposição
+Gráfico 2: Percentual de Exposição por Cliente (colorido por risco)
+
+🔧 Personalização
+Modificar Faixas de Risco
+Edite as condições no código:
+
+python
+conditions = [
+    df_analysis['Percentage Exposure'] <= 25,
+    (df_analysis['Percentage Exposure'] > 25) & (df_analysis['Percentage Exposure'] <= 50),
+    (df_analysis['Percentage Exposure'] > 50) & (df_analysis['Percentage Exposure'] <= 75),
+    df_analysis['Percentage Exposure'] > 75
+]
+Adicionar Novos Dados
+Inclua novos registros nos dicionários payment_data e customer_data
+
+📋 Exemplo de Saída
+Cliente	Limite Crédito	Exposição	% Uso	Risco
+John Smith	$200.000	$47.900	23.81%	Low Risk
+Sarah Brown	$125.000	$103.000	86.80%	Critical Risk
+🐛 Solução de Problemas
+Erro: "ModuleNotFoundError"
+
+Execute: pip install pandas matplotlib openpyxl
+
+Erro ao gerar PDF
+
+Verifique se há permissão de escrita no diretório
+
+Feche o arquivo PDF se estiver aberto
+
+Dados não aparecem
+
+Verifique a formatação das datas e valores
+
+Confirme os nomes dos clientes entre as tabelas
+
+📞 Suporte
+Para dúvidas ou problemas:
+
+Verifique se todas as dependências estão instaladas
+
+Confirme a formatação dos dados de entrada
+
+Verifique o console para mensagens de erro
+
+📄 Licença
+Este projeto é para fins educacionais e pode ser adaptado conforme necessário.
+
+Desenvolvido para análise financeira e gestão de risco de crédito
