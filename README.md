@@ -27,4 +27,5 @@ Nível de Risco	Faixa de Exposição
 Low Risk	≤ 25%
 Medium Risk	> 25% e ≤ 50%
 High Risk	> 50% e ≤ 75%
+
 Critical Risk	> 75%
